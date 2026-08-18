@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>john portifolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/brands.min.css"
+        integrity="sha512-m0oLz1v7KqlXtoyxY2LmR11D1iUnjOykxdeLg2FjtwKwPW78NYG5/XETzS+KDekWZqZIRsQNhPwpQuxtOQ4+nw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo_name">
+            <div class="logo">
+                <img src="images/john2.jpeg" alt="logo">
+            </div>
+            <div class="logname">
+                jk ✔️
+            </div>
+        </div>
+        <div class="navmenu" id="navmenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#about">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="contact" id="contact-menu">
+            <a href="mailto:johnnyk3922@gmail.com">Email/contact</a>
+        </div>
+        <div class="hamburger-btn" id="hamburger-btn">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+    <div class="devicemenu" id="devicemenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#about">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="mailto:johnnyk3922@gmail.com">Email/contact</a>
+
+    </div>
+    <main>
+        <!-- hero section -->
+        <div class="herosection" id="home">
+            <div class="heroname">
+                <h2>HI, I'm John</h2>
+                <p>A web developer and designer who creates user-friendly and functional websites.
+                    I design and develop websites that are
+                    visually appealing, easy to navigate, and optimized for
+                    performance. My goal is to help businesses establish a strong
+                    online presence and achieve their digital objectives.
+                </p>
+                <button class="btnreach"><a href="#contact">reach me</a></button>
+                <button class="btnreach">view my work</button>
+            </div>
+            <div class="heroimage">
+                <div class="image">
+
+                    <img src="images/profile.png" alt="john">
+                </div>
+
+            </div>
+        </div>
+        <!-- about section -->
+        <div class="aboutsection" id="about">
+            <div>
+                <h2>About me</h2>
+                <p>I'm a Computer Science student interested
+                    in creating simple, beautiful and intuitive
+                    digital experiences.</p>
+                <p>
+                    I enjoy turning complex problems into
+                    easy-to-use designs.</p>
+            </div>
+            <div>
+                <h3>🎓 Education</h3>
+                <p>
+                    Diploma in Computer Science
+                    <br>
+                    Thika Technical Training Institute
+                </p>
+                <hr>
+                <h3>📍 Location</h3>
+                <p>
+                    Thika, Kiambu County, Kenya
+                </p>
+
+            </div>
+            <div>
+                <div class="skills" id="about">
+                    <h3>Skills</h3>
+                    <span>fronted-developer</span>
+                    <ul>
+                        <li>html</li>
+                        <li>css</li>
+                        <li>javascript</li>
+                        <li>react</li>
+                    </ul>
+                    <span>backend</span>
+                    <ul>
+                        <li>python</li>
+                        <li>java</li>
+                        <li>c++</li>
+                    </ul>
+                    <span>database</span>
+                    <li>mysql</li>
+                </div>
+
+            </div>
+        </div>
+        <!-- contact section -->
+        <div class="contact" id="contact">
+            <h4>reach me on</h4>
+            <div class="socialmedia">
+                <a href="https://www.linkedin.com/in/John Njuguna/" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn
+                </a>
+                <a href="mailto:johnnyk3922@gmail.com">
+                    <i class="fa-regular fa-envelope"></i>
+                    Gmail
+                </a>
+                <a href="https://wa.me/254796294893" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    WhatsApp
+                </a>
+                <a href="tel:+254796294893">
+                    <i class="fa-solid fa-phone"></i>
+                    Call me
+                </a>
+
+            </div>
+
+
+        </div>
+        <footer>
+            <div>
+                john kimani
+                <p>A student pershionate in web-development</p>
+
+            </div>
+            <div>
+                <h3>quick links</h3>
+                <a href="#home">home</a>
+                <a href="#about">About</a>
+                <a href="#about">service</a>
+                <a href="#contact">contact</a>
+            </div>
+            <div>
+                reserved
+                <p>© 2026 john kimani. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </main>
+    <script>
+
+
+        const hamburger = document.querySelector('#hamburger-btn');
+        const devicemenu = document.querySelector('#devicemenu');
+        const menuLinks = document.querySelectorAll('.devicemenu a');
+
+        // Toggle menu and hamburger state on click
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('change');
+            devicemenu.classList.toggle('active');
+        });
+
+        // Close menu and reset hamburger icon when any link is clicked
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('change');
+                devicemenu.classList.remove('active');
+            });
+        });
+
+
+
+    </script>
+
+</body>
+
+</html>
